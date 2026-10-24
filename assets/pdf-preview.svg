@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="100%" height="100%" style="background:#0f172a; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <defs>
+    <filter id="modalShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Darkened Background with Blur Effect -->
+  <rect x="0" y="0" width="900" height="520" fill="#0f172a" opacity="0.95"/>
+
+  <!-- Modal Container -->
+  <g transform="translate(100, 30)" filter="url(#modalShadow)">
+    <rect x="0" y="0" width="700" height="460" rx="16" fill="#ffffff"/>
+    
+    <!-- Modal Header -->
+    <rect x="0" y="0" width="700" height="56" rx="16" fill="#f8fafc"/>
+    <text x="24" y="34" font-size="16" font-weight="800" fill="#0f172a">Ekspor Laporan Penilaian TKDN (PDF)</text>
+    <circle cx="664" cy="28" r="14" fill="#e2e8f0"/>
+    <text x="664" y="33" font-size="14" font-weight="700" fill="#64748b" text-anchor="middle">✕</text>
+    <line x1="0" y1="56" x2="700" y2="56" stroke="#e2e8f0" stroke-width="1"/>
+
+    <!-- Left Controls -->
+    <g transform="translate(24, 76)">
+      <text x="0" y="15" font-size="11" font-weight="800" fill="#475569" letter-spacing="0.5">FORMAT KERTAS</text>
+      <rect x="0" y="26" width="180" height="34" rx="8" fill="#005032"/>
+      <text x="16" y="47" font-size="12" font-weight="700" fill="#ffffff">A4 Portrait (1 Halaman)</text>
+
+      <rect x="0" y="68" width="180" height="34" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="16" y="89" font-size="12" font-weight="600" fill="#334155">A4 Landscape</text>
+
+      <rect x="0" y="110" width="180" height="34" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+      <text x="16" y="131" font-size="12" font-weight="600" fill="#334155">Thermal / Struk (80mm)</text>
+
+      <line x1="0" y1="160" x2="180" y2="160" stroke="#e2e8f0" stroke-width="1"/>
+
+      <text x="0" y="180" font-size="11" font-weight="800" fill="#475569" letter-spacing="0.5">FORMULIR DICETAK</text>
+      <rect x="0" y="192" width="180" height="24" rx="4" fill="#dcfce7"/>
+      <text x="24" y="208" font-size="11" font-weight="700" fill="#15803d">✓ Form 1.1 - Bahan</text>
+
+      <rect x="0" y="222" width="180" height="24" rx="4" fill="#dcfce7"/>
+      <text x="24" y="238" font-size="11" font-weight="700" fill="#15803d">✓ Form 1.4 - Rekapitulasi</text>
+
+      <rect x="0" y="280" width="180" height="42" rx="8" fill="#005032"/>
+      <text x="90" y="306" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">📥 Unduh PDF Sekarang</text>
+    </g>
+
+    <!-- Right PDF Sheet Preview Frame -->
+    <g transform="translate(230, 76)">
+      <!-- Sheet background -->
+      <rect x="0" y="0" width="445" height="360" rx="4" fill="#ffffff" stroke="#cbd5e1" filter="url(#modalShadow)"/>
+      <rect x="0" y="0" width="445" height="12" fill="#005032"/>
+
+      <!-- PDF Header -->
+      <text x="222" y="34" font-size="11" font-weight="800" fill="#0f172a" text-anchor="middle">FORMULIR REKAPITULASI PENILAIAN TKDN BARANG</text>
+      <text x="222" y="48" font-size="9" font-weight="600" fill="#64748b" text-anchor="middle">(Permenperin No. 35 Tahun 2025)</text>
+      <line x1="20" y1="56" x2="425" y2="56" stroke="#005032" stroke-width="1.5"/>
+
+      <!-- PDF Identity Grid -->
+      <rect x="20" y="66" width="405" height="52" fill="#f8fafc" stroke="#e2e8f0" rx="4"/>
+      <text x="28" y="80" font-size="8" font-weight="700" fill="#475569">Pelaku Usaha : PT Indah Amanah Contoh</text>
+      <text x="28" y="93" font-size="8" font-weight="700" fill="#475569">NPWP / NIB    : 00.000.000.0-000.000</text>
+      <text x="28" y="106" font-size="8" font-weight="700" fill="#475569">Produk / SKU : Cat Water Based / CWB-IND-2025-V2</text>
+
+      <!-- PDF Score Highlight -->
+      <rect x="20" y="126" width="405" height="40" fill="#f0fdf4" stroke="#86efac" rx="4"/>
+      <text x="32" y="150" font-size="16" font-weight="900" fill="#166534">NILAI TKDN TOTAL: 52,85%</text>
+      <text x="320" y="149" font-size="9" font-weight="800" fill="#15803d">[ LULUS AMBANG BATASE ]</text>
+
+      <!-- PDF Mini Table -->
+      <rect x="20" y="174" width="405" height="110" fill="#ffffff" stroke="#cbd5e1" rx="2"/>
+      <rect x="20" y="174" width="405" height="18" fill="#e2e8f0"/>
+      <text x="26" y="186" font-size="8" font-weight="800" fill="#0f172a">Unsur Komponen</text>
+      <text x="260" y="186" font-size="8" font-weight="800" fill="#0f172a">KDN (%)</text>
+      <text x="340" y="186" font-size="8" font-weight="800" fill="#0f172a">KLN (%)</text>
+
+      <text x="26" y="204" font-size="8" fill="#334155">I. Material / Bahan Langsung</text>
+      <text x="260" y="204" font-size="8" font-weight="700" fill="#166534">27,85%</text>
+      <text x="340" y="204" font-size="8" fill="#64748b">47,15%</text>
+      <line x1="20" y1="212" x2="425" y2="212" stroke="#f1f5f9"/>
+
+      <text x="26" y="226" font-size="8" fill="#334155">II. Tenaga Kerja Langsung</text>
+      <text x="260" y="226" font-size="8" font-weight="700" fill="#166534">10,00%</text>
+      <text x="340" y="226" font-size="8" fill="#64748b">0,00%</text>
+      <line x1="20" y1="234" x2="425" y2="234" stroke="#f1f5f9"/>
+
+      <text x="26" y="248" font-size="8" fill="#334155">III. Biaya Tidak Langsung (Overhead)</text>
+      <text x="260" y="248" font-size="8" font-weight="700" fill="#166534">15,00%</text>
+      <text x="340" y="248" font-size="8" fill="#64748b">0,00%</text>
+      <line x1="20" y1="256" x2="425" y2="256" stroke="#f1f5f9"/>
+
+      <rect x="20" y="258" width="405" height="26" fill="#f8fafc"/>
+      <text x="26" y="274" font-size="9" font-weight="800" fill="#0f172a">TOTAL CAPAIAN TKDN</text>
+      <text x="260" y="274" font-size="10" font-weight="900" fill="#005032">52,85%</text>
+
+      <!-- Signature Section -->
+      <text x="320" y="304" font-size="8" fill="#475569">Jakarta, 26 Juli 2026</text>
+      <text x="320" y="314" font-size="8" font-weight="700" fill="#0f172a">Tim Verifikator TKDN</text>
+      <line x1="320" y1="344" x2="410" y2="344" stroke="#475569" stroke-width="1"/>
+      <text x="320" y="352" font-size="7" fill="#64748b">(Tanda Tangan &amp; Stempel)</text>
+    </g>
+  </g>
+</svg>

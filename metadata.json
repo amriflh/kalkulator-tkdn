@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator & Rekapitulasi TKDN",
+  "description": "Kalkulator TKDN Presisi berdasarkan Permenperin No. 35 Tahun 2025 dengan Ekspor PDF, Manajemen Proyek, dan UI Material Design Modern.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Light Theme Material Design Palette with High-Contrast Dark Text */
+    --color-primary: #005032;
+    --color-primary-container: #1d6947;
+    --color-on-primary: #ffffff;
+    --color-on-primary-container: #153e2a;
+    --color-surface: #f4f6fb;
+    --color-surface-card: #ffffff;
+    --color-surface-container-low: #eef2fa;
+    --color-surface-container: #e2eaf8;
+    --color-surface-container-high: #d2e0f8;
+    --color-on-surface: #020617;
+    --color-on-surface-variant: #0f172a;
+    --color-outline: #475569;
+    --color-outline-variant: #94a3b8;
+    --color-border: #cbd5e1;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: #020617;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Material Design Utilities */
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.m3-card {
+  background-color: var(--color-surface-card);
+  border-radius: 1.25rem;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--color-border);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.striped-track {
+  background: repeating-linear-gradient(
+    -45deg,
+    #e2e8f0,
+    #e2e8f0 6px,
+    #f1f5f9 6px,
+    #f1f5f9 12px
+  );
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 9999px;
+}
+
+/* Print Rules */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11pt !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .m3-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid !important;
+  }
+}
+
+@media screen {
+  .print-only {
+    display: none !important;
+  }
+}
+
